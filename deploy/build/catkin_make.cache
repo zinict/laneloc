@@ -1,0 +1,2 @@
+cam_ipm:lane_seg
+-DCATKIN_DEVEL_PREFIX=/home/jt/LaneLoc/deploy/devel -DCMAKE_INSTALL_PREFIX=/home/jt/LaneLoc/deploy/install -G Unix Makefiles
